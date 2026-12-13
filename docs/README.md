@@ -30,8 +30,8 @@
 ۵. گزارش Sprintها
 
 - "گزارش Sprint 1" (sprints/sprint-1.md)
-- "گزارش Sprint 2" (sprints/sprint-2.md)
-- "گزارش Sprint 3" (sprints/sprint-3.md)
+- "گزارش Sprint 2" (sprints/in progress)
+- "گزارش Sprint 3" (sprints/in progress)
 
 ---
 
