@@ -310,7 +310,8 @@ reviews| rating| بررسی و تحلیل امتیازها
 ۸. نمونه Queryها
 
 ۸.۱ جست‌وجوی تعمیرکار بر اساس تخصص
-<p dir="rtl">
+
+<div dir="rtl" align="right">
 
 
 SELECT id, name, specialty, location, rating
@@ -330,7 +331,7 @@ SELECT id, origin, destination, transport_cost, status
 FROM assistance_requests
 WHERE customer_id = 5
 ORDER BY id DESC;
-</p>
+</div>
 
 ---
 
