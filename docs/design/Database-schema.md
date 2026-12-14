@@ -29,13 +29,13 @@
 ---
 
 ۲. نمای کلی
-<p dir="rtl">
+<div dir="rtl" align="right">
 
 ۲.۱ DBMS انتخاب‌شده
 
 PostgreSQL
 
-</p>
+</div>
 دلیل انتخاب پیشنهادی:
 
 - پایگاه داده رابطه‌ای قدرتمند
@@ -224,15 +224,20 @@ appointments ↔ repair_estimates| هر نوبت می‌تواند یک برآو
 
 ۴.۳ کلیدهای خارجی (Foreign Keys)
 
-- "vehicles.owner_id" → "users.id"
-- "mechanic_profiles.user_id" → "users.id"
-- "repair_shops.owner_id" → "users.id"
-- "appointments" → "users", "vehicles", "mechanic_profiles", "repair_shops"
-- "repair_estimates.appointment_id" → "appointments.id"
-- "assistance_providers.user_id" → "users.id"
-- "assistance_requests" → "users", "assistance_providers"
-- "reviews" → "users", "mechanic_profiles", "assistance_providers"
-- "complaints.user_id" → "users.id"
+
+    |کلید خارجی |کلید مرجع |
+    |---|---|
+| "vehicles.owner_id" | "users.id"|
+| "mechanic_profiles.user_id" | "users.id"|
+| "repair_shops.owner_id" | "users.id"|
+| "appointments" | "users", "vehicles", "mechanic_profiles", "repair_shops"|
+| "repair_estimates.appointment_id" | "appointments.id"|
+| "assistance_providers.user_id" | "users.id"|
+| "assistance_requests" | "users", "assistance_providers"|
+| "reviews" |"users", "mechanic_profiles", "assistance_providers"|
+| "complaints.user_id" | "users.id"|
+    
+
 
 ---
 
