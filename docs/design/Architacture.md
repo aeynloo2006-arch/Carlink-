@@ -54,6 +54,8 @@ Monolith + Layered Architecture
 - مناسب برای مرحله اولیه طراحی و توسعه پروژه
 
 ۲.۲ دیاگرام لایه‌ها
+### ۲.۲ دیاگرام لایه‌ها
+```mamermaid
 flowchart TB
     A["Presentation Layer<br/>Website: React<br/>Mobile: React Native"]
     B["Business Layer<br/>Node.js + Express<br/>مدیریت کاربران، تعمیرگاه‌ها و خدمات"]
@@ -61,6 +63,7 @@ flowchart TB
 
     A --> B
     B --> C
+```
 این دیاگرام نمای پیشنهادی معماری سیستم است و بیانگر پیاده‌سازی واقعی نیست.
 
 ۲.۳ جریان داده
