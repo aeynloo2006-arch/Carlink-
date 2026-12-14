@@ -43,45 +43,28 @@ PostgreSQL
 - مناسب برای توسعه وب‌سایت و اپلیکیشن موبایل
 
 ۲.۲ ERD — نمای کلی
+```mermaid
+### دیاگرام ارتباط جداول پایگاه داده
 
-              ┌──────────────┐
-              │    users     │
-              └──────┬───────┘
-                     │
-       ┌─────────────┼──────────────┐
-       │             │              │
-       ▼             ▼              ▼
-  ┌─────────┐  ┌──────────────┐ ┌──────────────┐
-  │ vehicles│  │mechanic_     │ │assistance_   │
-  │         │  │profiles      │ │providers     │
-  └────┬────┘  └──────┬───────┘ └──────┬───────┘
-       │              │                │
-       ▼              ▼                │
-  ┌──────────────┐    │                │
-  │ appointments │◄───┘                │
-  └──────┬───────┘                     │
-         │                             │
-         ▼                             ▼
-  ┌──────────────┐              ┌─────────────────┐
-  │repair_       │              │assistance_      │
-  │estimates     │              │requests         │
-  └──────────────┘              └─────────────────┘
+flowchart TB
+    users["users"]
 
-  ┌──────────────┐
-  │ repair_shops │
-  └──────┬───────┘
-         │
-         ▼
-    appointments
+    users --> vehicles["vehicles"]
+    users --> profiles["profiles"]
+    users --> providers["providers"]
+    users --> appointments["appointments"]
+    users --> requests["requests"]
+    users --> repair_shops["repair_shops"]
+    users --> reviews["reviews"]
+    users --> complaints["complaints"]
 
-  ┌──────────────┐       ┌──────────────┐
-  │    users     │──────►│   reviews    │
-  └──────────────┘       └──────────────┘
+    providers --> mechanics["mechanics"]
+    providers --> assistance["assistance providers"]
 
-  ┌──────────────┐       ┌──────────────┐
-  │    users     │──────►│  complaints  │
-  └──────────────┘       └──────────────┘
-
+    appointments --> repair["repair"]
+    appointments --> assistance_requests["assistance requests"]
+    appointments --> estimates["estimates"]
+```
 ---
 
 ۳. جداول
