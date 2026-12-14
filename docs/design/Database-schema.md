@@ -44,8 +44,7 @@ PostgreSQL
 
 ۲.۲ ERD — نمای کلی
 
-```mermaid
-### دیاگرام ارتباط جداول پایگاه داده
+```mermaid### دیاگرام ارتباط جداول پایگاه داده
 
 flowchart TD
     U["Users"]
