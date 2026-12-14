@@ -223,10 +223,8 @@ users ↔ assistance_providers| هر حساب امدادگر یک پروفایل
 appointments ↔ repair_estimates| هر نوبت می‌تواند یک برآورد هزینه داشته باشد
 
 ۴.۳ کلیدهای خارجی (Foreign Keys)
-
-
     |کلید خارجی |کلید مرجع |
-    |---|---|
+|---|---|
 | "vehicles.owner_id" | "users.id"|
 | "mechanic_profiles.user_id" | "users.id"|
 | "repair_shops.owner_id" | "users.id"|
