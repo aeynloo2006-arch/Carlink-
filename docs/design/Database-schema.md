@@ -43,28 +43,38 @@ PostgreSQL
 - مناسب برای توسعه وب‌سایت و اپلیکیشن موبایل
 
 ۲.۲ ERD — نمای کلی
+
 ```mermaid
 ### دیاگرام ارتباط جداول پایگاه داده
 
-flowchart TB
-    users["users"]
+flowchart TD
+    U["Users"]
+    V["Vehicles"]
+    P["Profiles"]
+    PR["Providers"]
+    A["Appointments"]
+    R["Requests"]
+    RS["Repair Shops"]
+    RV["Reviews"]
+    C["Complaints"]
 
-    users --> vehicles["vehicles"]
-    users --> profiles["profiles"]
-    users --> providers["providers"]
-    users --> appointments["appointments"]
-    users --> requests["requests"]
-    users --> repair_shops["repair_shops"]
-    users --> reviews["reviews"]
-    users --> complaints["complaints"]
+    U --> V
+    U --> P
+    U --> PR
+    U --> A
+    U --> R
+    U --> RS
+    U --> RV
+    U --> C
 
-    providers --> mechanics["mechanics"]
-    providers --> assistance["assistance providers"]
+    PR --> M["Mechanics"]
+    PR --> AS["Assistance"]
 
-    appointments --> repair["repair"]
-    appointments --> assistance_requests["assistance requests"]
-    appointments --> estimates["estimates"]
+    A --> RP["Repair"]
+    A --> AR["Assistance Requests"]
+    A --> E["Estimates"]
 ```
+
 ---
 
 ۳. جداول
