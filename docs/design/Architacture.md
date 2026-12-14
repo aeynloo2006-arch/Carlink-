@@ -55,7 +55,7 @@ Monolith + Layered Architecture
 
 ۲.۲ دیاگرام لایه‌ها
 ### ۲.۲ دیاگرام لایه‌ها
-```mamermaid
+```mermaid
 flowchart TB
     A["Presentation Layer<br/>Website: React<br/>Mobile: React Native"]
     B["Business Layer<br/>Node.js + Express<br/>مدیریت کاربران، تعمیرگاه‌ها و خدمات"]
