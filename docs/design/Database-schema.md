@@ -29,11 +29,12 @@
 ---
 
 ۲. نمای کلی
+<p dir="rtl">
 
 ۲.۱ DBMS انتخاب‌شده
 
 PostgreSQL
-
+</p>
 دلیل انتخاب پیشنهادی:
 
 - پایگاه داده رابطه‌ای قدرتمند
@@ -41,8 +42,10 @@ PostgreSQL
 - پشتیبانی از انواع داده متنوع
 - رایگان و متن‌باز
 - مناسب برای توسعه وب‌سایت و اپلیکیشن موبایل
-
+<p dir="rtl">
 ۲.۲ ERD — نمای کلی
+</p>
+
 ### دیاگرام ارتباط جداول پایگاه داده
 
 ```mermaid
@@ -303,6 +306,8 @@ reviews| rating| بررسی و تحلیل امتیازها
 ۸. نمونه Queryها
 
 ۸.۱ جست‌وجوی تعمیرکار بر اساس تخصص
+<p dir="rtl">
+
 
 SELECT id, name, specialty, location, rating
 FROM mechanic_profiles
@@ -321,6 +326,7 @@ SELECT id, origin, destination, transport_cost, status
 FROM assistance_requests
 WHERE customer_id = 5
 ORDER BY id DESC;
+</p>
 
 ---
 
