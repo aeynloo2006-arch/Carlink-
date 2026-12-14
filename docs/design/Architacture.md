@@ -175,7 +175,8 @@ ADR-03: انتخاب PostgreSQL
 
 ---
 
-<div dir="rtl">
+<div dir="rtl" align="right">
+
 
 ۵. REST API
 
@@ -183,7 +184,7 @@ Endpointهای زیر نمونه‌هایی از مسیرهای پیشنهادی
 
 ۵.۱ Endpointهای کاربران و خودروها
 
-</div>
+
 
 Method| Endpoint| توضیح
 |---|---|---|
@@ -223,6 +224,7 @@ GET| /api/shop/appointments| مشاهده درخواست‌ها و نوبت‌ه
 PUT| /api/assistance/profile| مدیریت اطلاعات امدادگر
 GET| /api/admin/users| مشاهده کاربران
 GET| /api/admin/reports| مشاهده گزارش‌های سامانه
+</div>
 
 ---
 
@@ -239,13 +241,13 @@ GET| /api/admin/reports| مشاهده گزارش‌های سامانه
 استفاده از Role-Based Access Control (RBAC) برای مدیریت دسترسی کاربران.
 
 نقش‌های اصلی:
-
+<p dir="rtl">
 - Customer
 - Shop Owner
 - Assistance Provider
 - System Manager
 - Admin
-
+</p>
 ۶.۳ امنیت API
 
 - استفاده از HTTPS
@@ -304,8 +306,9 @@ Version Control| Git + GitHub
 توجه: تمام فناوری‌های ذکرشده در این سند پیشنهادهای اولیه برای طراحی CarLink هستند و به معنای انتخاب نهایی، نصب یا پیاده‌سازی آن‌ها نیستند.
 
 ---
-</div>
+
 پیوست الف — تاریخچه تغییرات
 
 نسخه| تاریخ| تغییرات| تهیه‌کننده
 ۱.۰| ۱۴۰۵| تهیه نسخه اولیه سند معماری| تیم طراحی (علی عینلو)
+</div>
