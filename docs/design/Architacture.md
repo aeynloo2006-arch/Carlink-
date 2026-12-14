@@ -54,34 +54,13 @@ Monolith + Layered Architecture
 - مناسب برای مرحله اولیه طراحی و توسعه پروژه
 
 ۲.۲ دیاگرام لایه‌ها
+flowchart TB
+    A["Presentation Layer<br/>Website: React<br/>Mobile: React Native"]
+    B["Business Layer<br/>Node.js + Express<br/>مدیریت کاربران، تعمیرگاه‌ها و خدمات"]
+    C["Data Layer<br/>ORM / SQL<br/>PostgreSQL<br/>ذخیره و مدیریت اطلاعات"]
 
-┌──────────────────────────────────────────┐
-│          Presentation Layer              │
-│                                          │
-│       Website + Mobile Application       │
-│          React + React Native            │
-└────────────────────┬─────────────────────┘
-                     │
-                  REST API
-                     │
-┌────────────────────▼─────────────────────┐
-│            Business Layer                 │
-│                                          │
-│              Node.js + Express            │
-│                                          │
-│   مدیریت کاربران، تعمیرگاه‌ها و خدمات    │
-└────────────────────┬─────────────────────┘
-                     │
-                  ORM / SQL
-                     │
-┌────────────────────▼─────────────────────┐
-│              Data Layer                   │
-│                                          │
-│                PostgreSQL                 │
-│                                          │
-│          ذخیره و مدیریت اطلاعات          │
-└──────────────────────────────────────────┘
-
+    A --> B
+    B --> C
 این دیاگرام نمای پیشنهادی معماری سیستم است و بیانگر پیاده‌سازی واقعی نیست.
 
 ۲.۳ جریان داده
