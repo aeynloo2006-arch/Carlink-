@@ -1,7 +1,11 @@
+<div dir="rtl">
+
+
 سند طرح دیتابیس — کارلینک (CarLink)
 
 | 
 نام پروژه| کارلینک (CarLink)
+|---|---|
 نسخهٔ سند| ۱.۰
 تاریخ| ۱۴۰۵
 تهیه‌کننده| تیم طراحی کارلینک
@@ -85,6 +89,7 @@ PostgreSQL
 ۳.۱ جدول "users" (کاربران)
 
 ستون| نوع| توضیح
+|---|---|---|
 id| SERIAL PRIMARY KEY| شناسه کاربر
 name| VARCHAR(100)| نام کاربر
 phone| VARCHAR(20) UNIQUE| شماره تلفن
@@ -97,6 +102,7 @@ created_at| TIMESTAMP| تاریخ ایجاد حساب
 ۳.۲ جدول "vehicles" (خودروها)
 
 ستون| نوع| توضیح
+|---|---|---|
 id| SERIAL PRIMARY KEY| شناسه خودرو
 owner_id| INTEGER FK| شناسه مالک خودرو
 brand| VARCHAR(100)| برند خودرو
@@ -106,6 +112,7 @@ symptoms| TEXT| علائم و مشکلات خودرو
 ۳.۳ جدول "mechanic_profiles" (پروفایل تعمیرکاران)
 
 ستون| نوع| توضیح
+|---|---|---|
 id| SERIAL PRIMARY KEY| شناسه پروفایل
 user_id| INTEGER FK UNIQUE| شناسه حساب تعمیرکار
 name| VARCHAR(100)| نام تعمیرکار
@@ -116,6 +123,7 @@ rating| DECIMAL(3,2)| میانگین امتیاز
 ۳.۴ جدول "repair_shops" (تعمیرگاه‌ها)
 
 ستون| نوع| توضیح
+|---|---|---|
 id| SERIAL PRIMARY KEY| شناسه تعمیرگاه
 owner_id| INTEGER FK| شناسه صاحب تعمیرگاه
 name| VARCHAR(150)| نام تعمیرگاه
@@ -128,6 +136,7 @@ waiting_time| INTEGER| زمان تقریبی انتظار
 ۳.۵ جدول "appointments" (نوبت‌ها)
 
 ستون| نوع| توضیح
+|---|---|---|
 id| SERIAL PRIMARY KEY| شناسه نوبت
 customer_id| INTEGER FK| شناسه مشتری
 vehicle_id| INTEGER FK| شناسه خودرو
@@ -139,6 +148,7 @@ status| VARCHAR(30)| وضعیت نوبت
 ۳.۶ جدول "repair_estimates" (هزینه پیشنهادی تعمیر)
 
 ستون| نوع| توضیح
+|---|---|---|
 id| SERIAL PRIMARY KEY| شناسه برآورد هزینه
 appointment_id| INTEGER FK UNIQUE| شناسه نوبت
 amount| DECIMAL(12,0)| مبلغ پیشنهادی تعمیر
@@ -147,6 +157,7 @@ customer_decision| VARCHAR(20)| تصمیم مشتری
 ۳.۷ جدول "assistance_providers" (امدادگران)
 
 ستون| نوع| توضیح
+|---|---|---|
 id| SERIAL PRIMARY KEY| شناسه امدادگر
 user_id| INTEGER FK UNIQUE| شناسه حساب کاربری
 profile_info| TEXT| اطلاعات پروفایل
@@ -156,6 +167,7 @@ location| TEXT| موقعیت مکانی
 ۳.۸ جدول "assistance_requests" (درخواست‌های امداد)
 
 ستون| نوع| توضیح
+|---|---|---|
 id| SERIAL PRIMARY KEY| شناسه درخواست
 customer_id| INTEGER FK| شناسه مشتری
 provider_id| INTEGER FK| شناسه امدادگر
@@ -168,6 +180,7 @@ status| VARCHAR(30)| وضعیت درخواست
 ۳.۹ جدول "reviews" (نظرات و امتیازها)
 
 ستون| نوع| توضیح
+|---|---|---|
 id| SERIAL PRIMARY KEY| شناسه نظر
 customer_id| INTEGER FK| شناسه مشتری ثبت‌کننده
 mechanic_id| INTEGER FK NULL| شناسه تعمیرکار
@@ -180,6 +193,7 @@ comment| TEXT| متن نظر
 ۳.۱۰ جدول "complaints" (شکایت‌ها)
 
 ستون| نوع| توضیح
+|---|---|---|
 id| SERIAL PRIMARY KEY| شناسه شکایت
 user_id| INTEGER FK| شناسه کاربر ثبت‌کننده
 description| TEXT| توضیحات شکایت
@@ -193,6 +207,7 @@ created_at| TIMESTAMP| تاریخ ثبت شکایت
 ۴.۱ روابط یک‌به‌چند (1:N)
 
 رابطه| توضیح
+|---|---|
 users → vehicles| هر کاربر می‌تواند چند خودرو داشته باشد
 users → appointments| هر مشتری می‌تواند چند نوبت داشته باشد
 users → assistance_requests| هر مشتری می‌تواند چند درخواست امداد ثبت کند
@@ -206,6 +221,7 @@ users → complaints| هر کاربر می‌تواند چند شکایت ثبت
 ۴.۲ روابط یک‌به‌یک (1:1)
 
 رابطه| توضیح
+|---|---|
 users ↔ assistance_providers| هر حساب امدادگر یک پروفایل امدادگری دارد
 appointments ↔ repair_estimates| هر نوبت می‌تواند یک برآورد هزینه داشته باشد
 
@@ -236,6 +252,7 @@ appointments ↔ repair_estimates| هر نوبت می‌تواند یک برآو
 ۵.۳ ایندکس‌های اضافی
 
 جدول| ستون| دلیل
+|---|---|---|
 users| phone| جست‌وجوی حساب کاربری
 mechanic_profiles| specialty| جست‌وجوی تعمیرکار بر اساس تخصص
 mechanic_profiles| location| جست‌وجوی مکانی
@@ -317,8 +334,10 @@ ORDER BY id DESC;
 ۹. تاریخچه تغییرات
 
 نسخه| تاریخ| تغییرات| تهیه‌کننده
+|---|---|---|---|
 ۱.۰| ۱۴۰۵| تهیه نسخه اولیه سند طرح دیتابیس| تیم طراحی کارلینک
 
 ---
 
 نکته: این سند یک طرح اولیه برای پایگاه داده کارلینک است. انتخاب نهایی DBMS، بررسی دقیق روابط و اجرای ساختار جداول در مراحل بعدی پروژه انجام خواهد شد.
+</div>
